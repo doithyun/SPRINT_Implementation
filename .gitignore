@@ -1,0 +1,16 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env
+.DS_Store
+*.pth
+*.pt
+*.pkl
+*.zip
+*.tar.gz
+*.log
+dataset/
+ckpt/
+uncertainty/
+runs/
+followup/
